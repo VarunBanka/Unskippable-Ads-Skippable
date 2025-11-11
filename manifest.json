@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "YT Adblock Redirector",
+  "version": "1.0",
+  "description": "Shows a popup on video play to redirect to ad-free version.",
+  "permissions": ["activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["*://www.youtube.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+  // "icons": {
+  //   "48": "icon.png"
+  // }
+}
