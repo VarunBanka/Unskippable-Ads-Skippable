@@ -1,0 +1,104 @@
+body {
+  background-color: #0f0f0f;
+  color: white;
+  width: 320px;
+  min-height: 340px;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+}
+
+/* ---------- HEADER ---------- */
+header {
+  padding-top: 20px;
+}
+
+h1 {
+  font-size: 20px;
+  margin-bottom: 6px;
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+h2 {
+  font-size: 13px;
+  font-weight: normal;
+  color: #aaa;
+  margin-top: 0;
+}
+
+/* ---------- MAIN ---------- */
+main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px 15px;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #ddd;
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  background-color: #1a1a1a;
+  padding: 16px 10px;
+  border-top: 1px solid #333;
+  font-size: 13px;
+}
+
+footer a {
+  color: #8b5cf6;
+  text-decoration: none;
+  margin: 0 4px;
+  transition: color 0.2s ease;
+}
+
+footer a:hover {
+  color: #a78bfa;
+  text-decoration: underline;
+}
+
+/* ---------- GITHUB BUTTON ---------- */
+#github-btn {
+  background: linear-gradient(90deg, #6366f1, #8b5cf6);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+  transition: all 0.2s ease;
+}
+
+#github-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+#github-btn img {
+  width: 18px;
+  height: 18px;
+  filter: invert(1);
+}
+
+/* ---------- SOCIAL LINKS ---------- */
+.social-links {
+  margin-top: 8px;
+}
+
+.social-links a {
+  display: inline-block;
+  margin: 4px 6px;
+  font-size: 13px;
+}

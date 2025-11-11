@@ -1,29 +1,50 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-    <title>YT Fullscreen Checker</title>
-    <style>
-      body {
-        width: 200px;
-        font-family: Arial, sans-serif;
-        text-align: center;
-        padding: 10px;
-      }
-      button {
-        padding: 8px 12px;
-        font-size: 14px;
-        cursor: pointer;
-        border-radius: 6px;
-        border: none;
-        background-color: #cc0000;
-        color: white;
-      }
-    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YT Adblock Redirector</title>
+    <link rel="stylesheet" href="popup.css" />
   </head>
   <body>
-    <h3>YT Redirector</h3>
-    <button id="check">Run Check</button>
+    <header>
+      <h1>YT Adblock Redirector</h1>
+      <h2>Made by Varun Banka</h2>
+    </header>
 
-    <script src="popup.js"></script>
+    <main>
+      <p>
+        Go to any YouTube video and click on the <br />
+        <b>“🚫 Block Ads”</b> button at the bottom-right corner.
+      </p>
+    </main>
+
+    <footer>
+      <button id="github-btn">
+        <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/github.svg" alt="GitHub" />
+        @VarunBanka
+      </button>
+
+      <p>
+        Made by
+        <a href="https://varunbanka.github.io/" target="_blank">Varun Banka</a>
+      </p>
+
+      <div class="social-links">
+        <a href="https://www.instagram.com/varunbanka18" target="_blank">Instagram</a>
+        <a href="https://www.linkedin.com/in/varun-banka18" target="_blank">LinkedIn</a>
+        <a href="https://twitter.com/VarunBanka18" target="_blank">Twitter</a>
+        <br /><br />
+        <a href="https://github.com/VarunBanka/Ugh-Just-Show-Me-Results" target="_blank">
+          Source Code
+        </a>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("github-btn").addEventListener("click", () => {
+        window.open("https://github.com/VarunBanka", "_blank");
+      });
+    </script>
   </body>
 </html>
