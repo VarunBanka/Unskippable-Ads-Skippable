@@ -21,7 +21,21 @@
     }
   ],
   "background": {
-    "service_worker": "background.js"
+    "scripts": ["background.js"]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "unskippableads@varunbanka",
+      "strict_min_version": "109.0",
+      "data_collection_permissions": {
+        "required": ["none"],
+        "collects_data": false,
+        "data_collected": [],
+        "data_shared_with_third_parties": false,
+        "data_retention": "no_data_collected",
+        "third_party_data_sharing_policy": "no_data_collected"
+      }
+    }
   },
   "icons": {
     "16": "icons/icon16.png",
