@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "ad.remove()",
+  "name": "Unskippable Ads Skippable",
   "version": "1.1",
   "description": "Shows a persistent Block Ads button on YouTube videos.",
   "permissions": ["activeTab", "scripting"],
