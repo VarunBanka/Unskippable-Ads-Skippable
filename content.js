@@ -5,7 +5,7 @@
 
     const popup = document.createElement("div");
     popup.id = "yt-adblock-popup";
-    popup.textContent = "🚫 Block Ads";
+    popup.textContent = "🚫 Skip Ads";
     Object.assign(popup.style, {
       position: "fixed",
       bottom: "100px",

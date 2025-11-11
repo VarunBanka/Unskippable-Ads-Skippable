@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Unskippable Ads Skippable",
   "version": "1.1",
-  "description": "Shows a persistent Block Ads button on YouTube videos.",
+  "description": "Shows a persistent Skip Ads button on YouTube videos.",
   "permissions": ["activeTab", "scripting"],
   "action": {
     "default_popup": "popup.html",
