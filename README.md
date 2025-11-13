@@ -13,6 +13,18 @@ Turns unskippable YouTube ads into skippable ones.
 
 ## Installation 🚀
 
+### 🦊 For Firefox Users  
+The extension is available on **Firefox**!
+
+[![Get it for Firefox](https://img.shields.io/badge/Get%20it%20for-Firefox-FF7139?style=for-the-badge&logo=firefox&logoColor=white)](https://addons.mozilla.org/en-US/firefox/addon/unskippable-ads-skippable/)
+
+### 🌊 For Microsoft Edge Users 
+Now also available on **Microsoft Edge**!
+
+[![Get it for Edge](https://img.shields.io/badge/Get%20it%20for-Edge-0078D7?style=for-the-badge&logo=microsoft-edge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/unskippable-ads-skippable/kiejmlfcnlhcedkokinfohlkbooecncc)
+
+### For Chrome and Other Chromium-Based Browsers
+
 As this is a community-driven passion project, I've chosen to keep it free and accessible to all users. To maintain this commitment, the extension is temporarily available for Chrome via manual installation while I explore sustainable distribution options.
 
 In the meantime, you can install it manually:
